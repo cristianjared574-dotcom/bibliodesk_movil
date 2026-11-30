@@ -22,7 +22,6 @@ class VisortextoActivity : AppCompatActivity(){
     private lateinit var presentador: clsVisorTextoPresentador
 
     private lateinit var btnRegresar: ImageButton
-    private lateinit var txtSeccion: TextView
     private lateinit var btnAumentarTexto: Button
     private lateinit var btnDisminuirTexto: Button
     private lateinit var btnLecturaVoz: ImageButton
@@ -53,7 +52,6 @@ class VisortextoActivity : AppCompatActivity(){
         }
 
         btnRegresar = findViewById(R.id.btnRegresar)
-        txtSeccion = findViewById(R.id.txtSeccion)
         btnAumentarTexto = findViewById(R.id.btnAumentarTexto)
         btnDisminuirTexto = findViewById(R.id.btnDisminuirTexto)
         btnLecturaVoz = findViewById(R.id.btnLecturaVoz)
@@ -132,7 +130,7 @@ class VisortextoActivity : AppCompatActivity(){
         txtSubcapituloVisor.text = seccion.tituloSeccion
         txtContenidoVisor.text = seccion.contenido
         txtContenidoVisor.textSize = tamanioTextoSp
-        txtPaginaVisor.text = "Sección $posicionActual de $totalSecciones"
+        txtPaginaVisor.text = "Página $posicionActual de $totalSecciones"
         btnAnteriorPagina.isEnabled = hayAnterior
         btnSiguientePagina.isEnabled = haySiguiente
         textoActual = "${seccion.tituloSeccion}. ${seccion.contenido}"

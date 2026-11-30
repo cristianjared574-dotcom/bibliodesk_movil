@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "905138958281",
+    "project_id": "bibliodesk-a03c0",
+    "storage_bucket": "bibliodesk-a03c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905138958281:android:b3d0c6abf86998f1eb4218",
+        "android_client_info": {
+          "package_name": "com.example.bibliodesk_movil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSQee6x0rrABWIMwQJ3cqLaROUf6rBpek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
