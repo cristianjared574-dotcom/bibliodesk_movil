@@ -19,3 +19,7 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+#Aplicamos reglas en los datas para evitar que la serializacion JSON falle en el relese
+# Conservar los modelos que BiblioDesk usa para enviar y recibir JSON.
+-keep @kotlinx.serialization.Serializable class com.example.bibliodesk_movil.Modelo.** { *; }

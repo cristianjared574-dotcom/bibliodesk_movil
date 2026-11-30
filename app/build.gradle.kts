@@ -1,4 +1,7 @@
+import com.google.firebase.appdistribution.gradle.firebaseAppDistribution
 plugins {
+    id("com.google.gms.google-services")
+    id("com.google.firebase.appdistribution")
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     //plugin de kotlin serialization
@@ -21,11 +24,20 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            //se pasa a true lo que activa ofuscamiento y optamiza con R8
+            isMinifyEnabled = true
+            /*Elimina recursos que no se utilizan ejemplo si una imagen no se utiliza, se elimina
+            del apk para reducir su tamaño*/
+            isShrinkResources = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+            firebaseAppDistribution {
+                artifactType = "APK"
+                artifactPath = project.file("release/app-release.apk").absolutePath
+                releaseNotes = "Versión de prueba de BiblioDesk"
+            }
         }
     }
     compileOptions {
@@ -38,6 +50,8 @@ android {
 }
 
 dependencies {
+
+    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
 
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.core.ktx)

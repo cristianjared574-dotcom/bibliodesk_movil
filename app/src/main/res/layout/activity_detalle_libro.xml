@@ -83,7 +83,7 @@
                         android:id="@+id/txtTitulo"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:textSize="20sp"
+                        android:textSize="21sp"
                         android:text="Textview"
                         android:textStyle="bold"
                         android:textColor="#212121"
@@ -94,14 +94,14 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="10dp"
-                        android:textSize="14sp"
+                        android:textSize="16sp"
                         android:text="Textview"
                         android:textColor="#75685E"
                         android:layout_marginBottom="4dp"/>
 
                     <TextView
                         android:id="@+id/txtCategoria"
-                        android:layout_width="213dp"
+                        android:layout_width="170dp"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="15dp"
                         android:background="#ECE0E0"
@@ -111,7 +111,7 @@
                         android:paddingBottom="2dp"
                         android:text="Textview"
                         android:textColor="#7B1E1E"
-                        android:textSize="13sp" />
+                        android:textSize="16sp" />
                 </LinearLayout>
             </LinearLayout>
 
@@ -120,7 +120,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="15dp"
                 android:text="Descripción"
-                android:textSize="16sp"
+                android:textSize="18sp"
                 android:textStyle="bold"
                 android:textColor="#7B1E1E"
                 android:layout_marginBottom="4dp"/>
@@ -129,7 +129,7 @@
                 android:id="@+id/txtDescripcion"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:textSize="14sp"
+                android:textSize="16sp"
                 android:textColor="#424242"
                 android:text="Textview"
                 android:layout_marginBottom="16dp"/>
@@ -138,7 +138,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Información bibliográfica"
-                android:textSize="16sp"
+                android:textSize="18sp"
                 android:textStyle="bold"
                 android:textColor="#7B1E1E"
                 android:layout_marginBottom="8dp"/>
@@ -148,7 +148,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:textSize="14sp"
+                android:textSize="16sp"
                 android:text="Textview"
                 android:textColor="#424242"
                 android:drawablePadding="8dp"
@@ -159,7 +159,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:textSize="14sp"
+                android:textSize="16sp"
                 android:text="Textview"
                 android:textColor="#424242"
                 android:drawablePadding="8dp"
@@ -170,7 +170,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:textSize="14sp"
+                android:textSize="16sp"
                 android:text="Textview"
                 android:textColor="#424242"
                 android:drawablePadding="8dp"
@@ -181,7 +181,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:textSize="14sp"
+                android:textSize="16sp"
                 android:text="Textview"
                 android:textColor="#424242"
                 android:drawablePadding="8dp"
@@ -194,7 +194,7 @@
                 android:layout_marginBottom="8dp"
                 android:backgroundTint="#F5F5F5"
                 android:shadowColor="#673AB7"
-                android:text="Leer texto"
+                android:text="Ver muestra"
                 android:textColor="#7B1E1E"
                 android:textSize="18sp"
                 android:textStyle="bold"

@@ -188,13 +188,13 @@ class MainActivity : AppCompatActivity() {
                 )
             }
 
-            btnAumentar.isEnabled = nivelTexto < 5
+            btnAumentar.isEnabled = nivelTexto < 4
             btnDisminuir.isEnabled = nivelTexto > 0
         }
 
         // Aumentar tamaño
         btnAumentar.setOnClickListener {
-            if (nivelTexto < 5) {
+            if (nivelTexto < 4) {
                 nivelTexto++
                 aplicarTamanio()
             }
