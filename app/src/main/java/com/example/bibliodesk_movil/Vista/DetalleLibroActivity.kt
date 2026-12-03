@@ -90,11 +90,7 @@ class DetalleLibroActivity : AppCompatActivity() {
         txtIsbn.text = "ISBN: " + libro.isbn
         txtAnio.text = "Año: " + libro.anio.toString()
         txtPaginas.text = "Páginas: " + libro.paginas.toString()
-        btnDisponibilidad.text = if (libro.ejemplares_disponibles > 0) {
-            "Solicitar préstamo (${libro.ejemplares_disponibles} disponibles)"
-        } else {
-            "No disponible"
-        }
+
         btnDisponibilidad.isEnabled = libro.ejemplares_disponibles > 0
 
         if (libro.ruta_portada.isNotBlank()) {

@@ -36,10 +36,12 @@ class MainActivity : AppCompatActivity() {
     private lateinit var txtSinPrestamos: TextView
     private lateinit var menuInferior: BottomNavigationView
     private lateinit var btnVerPrestamo: Button
+
     private lateinit var btnPaginaOficial: Button
     private var nivelTexto = 0
     private var lectorVoz: TextToSpeech? = null
     private var vozActivada = false
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -62,7 +64,7 @@ class MainActivity : AppCompatActivity() {
         txtSinPrestamos = findViewById(R.id.txtSinPrestamos)
         menuInferior = findViewById(R.id.menuInferior)
         btnVerPrestamo = findViewById(R.id.btnVerPrestamo)
-        btnPaginaOficial = findViewById(R.id.btnPaginaOficial)
+        btnPaginaOficial= findViewById(R.id.btnPaginaOficial)
         configurarAccesibilidad()
         configurarMenu()
 
@@ -148,9 +150,9 @@ class MainActivity : AppCompatActivity() {
     }
 
     fun abrirPaginaWeb(v: View){
-        val SitioWeb = Uri.parse("https://christianjsh.somos4a.org/BiblioDesk_PaginaWeb/publico/index.php")
-        val intent = Intent(Intent.ACTION_VIEW,SitioWeb)
-        startActivity(intent)
+        val SitiWeb = Uri.parse("https://christianjsh.somos4a.org/BiblioDesk_PaginaWeb/publico/index.php")
+        val intent= Intent(Intent.ACTION_VIEW,SitiWeb)
+        startActivity((intent))
     }
 
 
@@ -324,7 +326,7 @@ class MainActivity : AppCompatActivity() {
             val rutaPortada = prestamo.rutaPortada?.trim().orEmpty()
 
             // dirección del servidor donde estan las img
-            val urlBase = "https://christianjsh.somos4a.org/BiblioDesk_PaginaWeb/"
+            val urlBase = "https://christianjsh.somos4a.org/bibliodesk_apis/"
 
             // obtener la direccion completa de la imagen
             val urlPortada = if (rutaPortada.startsWith("http")) {
