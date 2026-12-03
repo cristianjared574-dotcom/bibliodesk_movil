@@ -44,7 +44,7 @@ class catalogoLibrosAdaptador (private val activity: CatalogoActivity, private v
         holder.tvNombreAutor.text = catalogo.autor
         holder.tvdisponible.text = if (catalogo.ejemplaresDisponibles > 0) {
             holder.imgDisponible.setImageResource(R.drawable.ic_disponible_libro)
-            "Disponible"
+            "${catalogo.ejemplaresDisponibles} Disponible"
         } else {
             holder.imgDisponible.setImageResource(R.drawable.ic_nodisponible_libro)
             "No disponible"
