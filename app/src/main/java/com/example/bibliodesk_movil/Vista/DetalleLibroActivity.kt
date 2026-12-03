@@ -31,7 +31,7 @@ class DetalleLibroActivity : AppCompatActivity() {
     private lateinit var btnLeerTexto: Button
     private lateinit var btnDisponibilidad: Button
 
-    private val baseUrl = "https://christianjsh.somos4a.org/bibliodesk_apis/"
+    private val baseUrl = "https://christianjsh.somos4a.org/BiblioDesk_PaginaWeb/"
     private lateinit var presentador: clsDetalleLibroPresentador
     private var idLibro: Int = 0
 
@@ -75,6 +75,10 @@ class DetalleLibroActivity : AppCompatActivity() {
 
         presentador = clsDetalleLibroPresentador(this)
         presentador.cargarDetalle(idLibro)
+
+        btnDisponibilidad.setOnClickListener{
+            presentador.solicitarPrestamo(idLibro)
+        }
     }
 
     fun mostrarDetalleLibro(libro: dataLibroDetalle) {
@@ -103,6 +107,12 @@ class DetalleLibroActivity : AppCompatActivity() {
                 .load(urlPortada)
                 .into(ivPortada)
         }
+    }
+
+    fun solicitudExitosa(mensaje: String,folio: String){
+        Toast.makeText(this, mensaje, Toast.LENGTH_LONG).show()
+        btnDisponibilidad.text = "Solicitud enviada: ${folio.orEmpty()}"
+        btnDisponibilidad.isEnabled = false
     }
 
     fun mostrarError(mensaje: String) {

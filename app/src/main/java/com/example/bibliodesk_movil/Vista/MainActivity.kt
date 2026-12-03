@@ -14,6 +14,7 @@ import com.example.bibliodesk_movil.Modelo.dataInicioResponse
 import com.example.bibliodesk_movil.Presentador.clsInicioPresentador
 import com.example.bibliodesk_movil.R
 import android.content.Intent
+import android.net.Uri
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import android.widget.Button
 import android.util.TypedValue
@@ -35,6 +36,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var txtSinPrestamos: TextView
     private lateinit var menuInferior: BottomNavigationView
     private lateinit var btnVerPrestamo: Button
+    private lateinit var btnPaginaOficial: Button
     private var nivelTexto = 0
     private var lectorVoz: TextToSpeech? = null
     private var vozActivada = false
@@ -60,12 +62,15 @@ class MainActivity : AppCompatActivity() {
         txtSinPrestamos = findViewById(R.id.txtSinPrestamos)
         menuInferior = findViewById(R.id.menuInferior)
         btnVerPrestamo = findViewById(R.id.btnVerPrestamo)
+        btnPaginaOficial = findViewById(R.id.btnPaginaOficial)
         configurarAccesibilidad()
         configurarMenu()
 
         presenter = clsInicioPresentador(this)
 
         btnVerCatalogo.setOnClickListener(this::abrirCatalogo)
+
+        btnPaginaOficial.setOnClickListener(this::abrirPaginaWeb)
 
         btnVerPrestamo.setOnClickListener{
             startActivity(Intent(this,HistorialprestamoActivity::class.java))
@@ -140,6 +145,12 @@ class MainActivity : AppCompatActivity() {
 
 
 
+    }
+
+    fun abrirPaginaWeb(v: View){
+        val SitioWeb = Uri.parse("https://christianjsh.somos4a.org/BiblioDesk_PaginaWeb/publico/index.php")
+        val intent = Intent(Intent.ACTION_VIEW,SitioWeb)
+        startActivity(intent)
     }
 
 
@@ -313,7 +324,7 @@ class MainActivity : AppCompatActivity() {
             val rutaPortada = prestamo.rutaPortada?.trim().orEmpty()
 
             // dirección del servidor donde estan las img
-            val urlBase = "https://christianjsh.somos4a.org/bibliodesk_apis/"
+            val urlBase = "https://christianjsh.somos4a.org/BiblioDesk_PaginaWeb/"
 
             // obtener la direccion completa de la imagen
             val urlPortada = if (rutaPortada.startsWith("http")) {
