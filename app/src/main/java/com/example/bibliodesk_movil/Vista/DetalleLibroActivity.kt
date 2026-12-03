@@ -76,6 +76,7 @@ class DetalleLibroActivity : AppCompatActivity() {
         presentador = clsDetalleLibroPresentador(this)
         presentador.cargarDetalle(idLibro)
 
+
         btnDisponibilidad.setOnClickListener{
             presentador.solicitarPrestamo(idLibro)
         }
