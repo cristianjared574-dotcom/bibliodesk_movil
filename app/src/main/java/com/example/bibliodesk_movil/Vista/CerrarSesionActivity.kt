@@ -8,6 +8,7 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.bibliodesk_movil.Modelo.sesionUsuario
 import com.example.bibliodesk_movil.Presentador.clsCerrarSesionPresentador
 import com.example.bibliodesk_movil.R
 import com.google.android.material.bottomnavigation.BottomNavigationView
@@ -58,6 +59,8 @@ class CerrarSesionActivity : AppCompatActivity() {
     }
 
     fun cerrarSesionExitoso(mensaje: String) {
+
+        sesionUsuario.cerrarSesion()
 
         // Eliminar datos guardados del usuario
         val preferencias = getSharedPreferences("BiblioDesk", MODE_PRIVATE)

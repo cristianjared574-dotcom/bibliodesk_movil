@@ -39,7 +39,7 @@ class HistorialPrestamoAdaptador(
         holder.txtDevolucion.text = "Devolución: ${item.fechaDevolucion}"
         holder.txtActividad.text = item.estado
 
-        val baseUrl = "https://christianjsh.somos4a.org/bibliodesk_apis/"
+        val baseUrl = "https://christianjsh.somos4a.org/BiblioDesk_PaginaWeb/"
         val urlImagen = if (item.rutaImagen.startsWith("http")) {
             item.rutaImagen
         } else {
